@@ -1,69 +1,109 @@
 # SHUBHAM SHRIVASTAV
-### Software Engineer · Full Stack Developer · Technology Trainer
+### Software Engineer | Full Stack Developer | Technology Trainer
 
-![Hero Banner](https://capsule-render.vercel.app/api?type=waving&height=240&color=0:081526,35:123B5D,70:087E8B,100:12B8A6&text=ENGINEERING%20THE%20FUTURE&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20System%20Architecture%20%7C%20Continuous%20Growth&descSize=14&descAlignY=60)
+![Hero](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081526,30:123B5D,65:087E8B,100:20C9B0&text=BUILDING%20DIGITAL%20SOLUTIONS&fontSize=31&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20System%20Architecture%20%7C%20Innovation&descSize=14&descAlignY=60)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=700&color=20C9B0&center=true&vCenter=true&width=850&lines=Enterprise+Software+Development;Java+%7C+Spring+Boot+%7C+Microservices;Python+%7C+Django+%7C+REST+APIs;Full+Stack+Application+Engineering;Database+Design+%7C+System+Architecture;Building+Today.+Growing+Every+Day." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=700&color=20C9B0&center=true&vCenter=true&width=850&lines=Enterprise+Application+Development;Java+%7C+Spring+Boot+%7C+Microservices;Python+%7C+Django+%7C+REST+APIs;Full+Stack+Engineering;Database+Design+%7C+System+Architecture;Design.+Develop.+Deliver.+Grow." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/shubhamshrivastav07"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" /></a>
   <img src="https://komarev.com/ghpvc/?username=shubhamshrivastav07&style=for-the-badge&color=087E8B&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/github/followers/shubhamshrivastav07?style=for-the-badge&color=164E83&label=FOLLOWERS" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/shubhamshrivastav07?style=flat-square&color=E3A008&label=TOTAL+STARS" />
-  <img src="https://img.shields.io/github/last-commit/shubhamshrivastav07/shubhamshrivastav07?style=flat-square&color=16A085&label=LAST+PROFILE+UPDATE" />
+  <img src="https://img.shields.io/github/stars/shubhamshrivastav07?style=for-the-badge&color=E3A008&label=STARS" />
 </p>
 
 ---
 
-## 01 · Professional Identity
+# 01 · Annual GitHub Contribution Calendar
 
-I am a Software Developer and Technology Trainer interested in building reliable, scalable, and maintainable software solutions.
+<p align="center">
+  <b>CONSISTENCY · COMMITMENT · CONTINUOUS DEVELOPMENT</b>
+</p>
 
-My engineering interests span enterprise backend systems, full-stack application development, database engineering, distributed systems, API architecture, and user-centered digital products.
+![Annual Contribution Calendar](https://ghchart.rshah.org/20C9B0/shubhamshrivastav07)
 
-I believe in combining practical development experience with strong engineering fundamentals, continuous learning, and structured problem-solving.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated annual contribution snake" />
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shubhamshrivastav07&theme=github-dark-blue&hide_border=true&ring=20C9B0&fire=E3A008&currStreakLabel=20C9B0" width="90%" />
+</p>
+
+---
+
+# 02 · Developer Activity Dashboard
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhamshrivastav07&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshrivastav07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+</p>
+
+### Development Activity Timeline
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshrivastav07&bg_color=0D1117&color=20C9B0&line=087E8B&point=FFFFFF&area=true&hide_border=true&custom_title=Developer%20Activity%20Timeline" width="100%" />
+</p>
+
+### GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" />
+</p>
+
+---
+
+# 03 · Year-wise Coding Growth
+
+**Track long-term development activity and engineering consistency.**
+
+| Metric | Purpose |
+|---|---|
+| Annual Commits | Yearly coding activity |
+| Year-over-Year Growth | Annual commit change |
+| Active Contribution Days | Development consistency |
+| Repository Growth | Project creation and maintenance |
+| Pull Requests | Collaboration and code review |
+| Issues | Problem tracking |
+| Stars | Community recognition |
+| Language Distribution | Technology usage |
+
+### Annual Commit Trend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/yearly-commits.svg" width="100%" alt="Yearly commit growth chart" />
+</p>
+
+### Detailed Engineering Analytics
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" width="100%" alt="GitHub engineering metrics" />
+</p>
+
+---
+
+# 04 · Professional Profile
+
+Software Developer and Technology Trainer focused on enterprise application development, backend engineering, full-stack solutions, and modern software architecture.
+
+My technical interests include scalable application design, database-driven systems, RESTful services, microservices, user experience, and practical software engineering.
 
 ### Professional Focus
 
-- Enterprise Application Engineering
-- Backend Development and REST API Design
+- Enterprise Software Development
+- Backend Engineering and API Development
 - Full Stack Application Development
-- Microservices and Distributed Architecture
-- Database Engineering and Data Management
+- Database Design and Management
+- Microservices and Distributed Systems
 - UI/UX and Digital Product Design
 - Technical Training and Knowledge Sharing
 
-### Engineering Philosophy
-
-> Design with purpose. Build with discipline. Improve continuously.
-
 ---
 
-## 02 · Professional Experience
-
-| Role | Focus |
-|---|---|
-| Software Developer | Application development, backend systems, APIs and database integration |
-| Technology Trainer | Programming fundamentals, practical coding and technical knowledge sharing |
-
-### Engineering Capabilities
-
-- Requirement understanding and application planning
-- Modular and reusable software development
-- MVC and layered application architecture
-- Object-oriented programming principles
-- Database relationships and transaction handling
-- Debugging, testing and maintenance
-- Version control and collaborative development
-
----
-
-## 03 · Technology & Skill Universe
+# 05 · Technology & Skill Universe
 
 ### Programming Languages
 
@@ -78,7 +118,6 @@ I believe in combining practical development experience with strong engineering 
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-087E8B?style=for-the-badge)
 
 ### Frontend Engineering
 
@@ -87,23 +126,16 @@ I believe in combining practical development experience with strong engineering 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Databases & Data Engineering
+### Database & Infrastructure
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps & Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-### UI/UX & Business Intelligence
+### Design & Analytics
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
@@ -111,303 +143,262 @@ I believe in combining practical development experience with strong engineering 
 
 ### Animated Technology Collection
 
-![Tech Stack](https://skillicons.dev/icons?i=java,spring,python,django,js,react,html,css,mysql,postgres,mongodb,redis,docker,aws,git,github,figma&perline=9)
+![Technology Icons](https://skillicons.dev/icons?i=java,spring,python,django,js,react,html,css,mysql,postgres,mongodb,redis,docker,aws,git,github,figma&perline=9)
 
 ---
 
-## 04 · Engineering Skills Matrix
+# 06 · Engineering Activity & Focus Areas
 
-| Domain | Skills |
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Backend%20Engineering-087E8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-Frontend%20Development-164E83?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/03-Database%20Design-7353BA?style=for-the-badge" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/04-System%20Architecture-087E8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/05-UI%2FUX%20Design-DB6B32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/06-Data%20Analytics-247BA0?style=for-the-badge" />
+</p>
+
+### Engineering Competency Matrix
+
+| Domain | Technical Areas |
 |---|---|
-| Programming | OOP, Collections, Exception Handling, Data Structures |
-| Backend | Spring Boot, Spring MVC, Django, REST APIs |
-| Application Design | MVC, Layered Architecture, Modular Design |
-| Persistence | Hibernate, JPA, Django ORM |
-| Database | SQL, Relationships, Joins, Transactions |
+| Programming | OOP, Collections, Exception Handling |
+| Backend | Spring Boot, Spring MVC, Django |
+| API | REST, JSON, HTTP, API Integration |
+| Architecture | MVC, Layered Architecture, Microservices |
+| Database | SQL, ORM, Relationships, Transactions |
 | Frontend | React, JavaScript, HTML, CSS |
-| Infrastructure | Git, Docker, AWS Fundamentals |
+| DevOps | Git, Docker, AWS Fundamentals |
+| Design | Figma, Wireframes, Prototypes |
 | Analytics | Python, Tableau, Power BI |
-| Design | Figma, Wireframing, Prototyping |
-
-*Technology badges indicate tools and areas of practice, not independently verified proficiency scores.*
 
 ---
 
-## 05 · Featured Project Portfolio
+# 07 · Featured Project Portfolio
 
-### Enterprise Application Development
+### Enterprise Management Systems
 
 **Human Resource Management System**
 
-- Employee management and administration
+- Employee and user management
 - Attendance and leave workflows
-- Payroll-related application modules
-- User roles and access management
-- Database integration and reusable architecture
+- Payroll-related modules
+- Role-based access management
+- Database-driven application architecture
 
-**Technology focus:** Java, Spring MVC, Hibernate, JSP, MySQL.
+**Stack:** Java · Spring MVC · Hibernate · JSP · MySQL
 
-### Distributed Application Development
+### Backend & Microservices
 
-**Product & Order Microservices**
+**Product and Order Management**
 
 - Independent product and order services
 - REST API communication
-- Service integration and exception handling
-- Microservice architecture exploration
+- Service integration
+- Exception handling
+- Distributed application concepts
 
-**Technology focus:** Spring Boot, REST APIs, Java, MySQL.
+**Stack:** Java · Spring Boot · REST APIs · MySQL
 
-### Python Application Development
+### Python Business Applications
 
-**Django Business Applications**
+**Django Application Development**
 
-- Model-based application development
-- Form processing and validation
-- Authentication and session management
-- File handling and database operations
+- Model-driven application development
+- Forms and validation
+- Sessions and authentication
+- File handling
+- Database operations
 
-**Technology focus:** Python, Django, SQL.
+**Stack:** Python · Django · SQL
 
-### Analytics & Business Intelligence
+### Business Intelligence
 
 - Data processing and reporting
-- Business dashboards
-- Sales analysis and visualization
-- Data-driven decision support
+- Interactive business dashboards
+- Sales analysis
+- Data visualization
 
-**Technology focus:** Python, Tableau, Power BI.
+**Stack:** Python · Tableau · Power BI
 
 ---
 
-## 06 · System Architecture & Engineering Design
+# 08 · Application Architecture
 
-### Enterprise Application Architecture
+### Enterprise Architecture
 
 ```mermaid
 flowchart TD
-    A[Client / Frontend] --> B[Controller / API Layer]
+    A[User Interface] --> B[Controller Layer]
     B --> C[Business Service Layer]
-    C --> D[Repository / Data Access]
+    C --> D[Repository Layer]
     D --> E[(Database)]
-    C --> F[External Services]
-    C --> G[Authentication & Security]
+    C --> F[External API]
+    C --> G[Security & Authentication]
 ```
 
-### Microservices Architecture
+### Microservices Ecosystem
 
 ```mermaid
 flowchart TD
     A[API Gateway] --> B[Product Service]
     A --> C[Order Service]
-    B --> D[(Product Database)]
-    C --> E[(Order Database)]
-    C --> F[Message Broker]
+    B --> D[(Product DB)]
+    C --> E[(Order DB)]
+    C --> F[Kafka / Messaging]
     F --> G[Other Services]
 ```
 
-### Engineering Concepts
+### Development Lifecycle
 
-- MVC and layered architecture
-- Service and repository patterns
-- RESTful communication
-- Authentication and authorization
-- Event-driven architecture concepts
-- Caching and distributed communication
-- Reusable components and clean code
-
----
-
-## 07 · GitHub Account Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhamshrivastav07&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshrivastav07&layout=compact&theme=github_dark&hide_border=true&langs_count=10" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=shubhamshrivastav07&theme=github-dark-blue&hide_border=true&ring=20C9B0&fire=E3A008&currStreakLabel=20C9B0" />
-</p>
-
-### Development Activity Timeline
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshrivastav07&bg_color=0D1117&color=20C9B0&line=087E8B&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Development%20Activity" />
-</p>
-
-### GitHub Achievements
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" />
-</p>
+```mermaid
+flowchart LR
+    A[Requirements] --> B[Planning]
+    B --> C[UI/UX Design]
+    C --> D[Development]
+    D --> E[Testing]
+    E --> F[Deployment]
+    F --> G[Monitoring]
+    G --> H[Improvement]
+```
 
 ---
 
-## 08 · Year-wise Coding Growth & Engineering Analytics
+# 09 · UI/UX & Digital Product Design
 
-The objective is to track development activity over time instead of looking only at a single contribution streak.
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=1200&auto=format&fit=crop&q=85" width="100%" alt="UI UX design workspace" />
+</p>
 
-**Metrics to monitor:**
+### Product Design Activities
 
-| Growth Metric | What it tells |
+| Activity | Focus |
 |---|---|
-| Annual Commits | Coding activity per year |
-| Year-over-Year Growth | Change in yearly commit volume |
-| Repositories Created | Project development activity |
-| Pull Requests | Collaboration and code review |
-| Issues | Project tracking and problem-solving |
-| Stars Received | Community interest |
-| Active Contribution Days | Consistency |
-| Languages Used | Technology distribution |
+| Research | User needs and requirements |
+| Wireframing | Layout and information hierarchy |
+| Prototyping | Interactive user flows |
+| Design Systems | Reusable visual components |
+| Dashboard Design | Data visualization |
+| Responsive Design | Multi-device interfaces |
+| Usability | Navigation and accessibility |
 
-### Year-wise Commit History
+### Design-to-Development Workflow
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/yearly-commits.svg" alt="Year-wise GitHub commits and coding growth chart" />
-</p>
-
-### Detailed GitHub Metrics Dashboard
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" alt="GitHub engineering analytics dashboard" />
-</p>
+```mermaid
+flowchart LR
+    A[User Research] --> B[Wireframe]
+    B --> C[Figma Prototype]
+    C --> D[Frontend Development]
+    D --> E[API Integration]
+    E --> F[Final Product]
+```
 
 ---
 
-## 09 · Contribution Calendar
+# 10 · Coding Habits & Development Insights
 
-### Annual Contribution Activity
+The following activities are useful for understanding long-term engineering consistency:
 
-![Contribution Calendar](https://ghchart.rshah.org/20C9B0/shubhamshrivastav07)
-
-### Animated Contribution Journey
-
-![Contribution Snake Animation](https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 10 · Coding Habits & Developer Consistency
-
-The development dashboard should help visualize:
-
-- Most active coding weekdays
-- Most active coding hours
-- Commit frequency
-- Contribution streaks
-- Daily and weekly development patterns
-- Long-term coding consistency
+- Daily commit patterns
+- Most active weekdays
+- Contribution frequency
+- Coding streaks
+- Annual contribution history
+- Pull request activity
+- Repository maintenance
+- Technology distribution
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" alt="Coding habits and activity analytics" />
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" width="100%" alt="Developer habits analytics" />
 </p>
 
 ---
 
-## 11 · Weekly Development Schedule
+# 11 · Weekly Development Schedule
 
-A structured development routine for continuous technical improvement.
-
-| Day | Primary Focus | Activity |
+| Day | Focus | Planned Activity |
 |---|---|---|
-| Monday | Java & Spring | Backend development |
-| Tuesday | Python & Django | Application development |
-| Wednesday | Database Engineering | SQL and data modeling |
+| Monday | Java & Spring | Backend engineering |
+| Tuesday | Python & Django | Web applications |
+| Wednesday | Database | SQL and data modeling |
 | Thursday | Frontend | React and JavaScript |
-| Friday | System Design | Architecture and APIs |
-| Saturday | Project Development | Build and improve projects |
-| Sunday | Review & Learning | Documentation and planning |
+| Friday | Architecture | APIs and system design |
+| Saturday | Projects | Build and improve |
+| Sunday | Review | Learning and documentation |
 
-### Weekly Engineering Goals
+### Weekly Development Checklist
 
-- Complete practical coding exercises.
-- Improve an existing project.
-- Learn one new engineering concept.
-- Review code quality and architecture.
-- Update technical documentation.
-- Track development progress.
+- [ ] Build or improve a project feature
+- [ ] Practice programming concepts
+- [ ] Review application architecture
+- [ ] Improve code quality
+- [ ] Update project documentation
+- [ ] Explore a new technology
+- [ ] Review weekly progress
 
 ---
 
-## 12 · Career Growth Roadmap
+# 12 · Professional Growth Roadmap
 
 ```mermaid
 flowchart TD
     A[Programming Fundamentals] --> B[Backend Engineering]
     B --> C[Full Stack Development]
-    C --> D[Enterprise Application Architecture]
-    D --> E[Microservices & Distributed Systems]
-    E --> F[Cloud & DevOps Engineering]
+    C --> D[Enterprise Application Development]
+    D --> E[Microservices Architecture]
+    E --> F[Cloud & DevOps]
     F --> G[Advanced System Design]
+    G --> H[AI Integrated Applications]
 ```
 
-### Continuous Learning Areas
+### Continuous Learning
 
-| Area | Development Direction |
-|---|---|
-| Java | Advanced Java, Spring Boot |
-| Backend | Spring Cloud, Microservices |
-| Python | Django, API Development |
-| Frontend | React, Responsive Interfaces |
-| Database | SQL, Redis, Database Optimization |
-| Distributed Systems | Kafka, Service Communication |
-| Cloud | Docker, AWS |
-| AI | Generative AI and Application Integration |
-| Design | UI/UX, Figma, Design Systems |
-| Analytics | Tableau, Power BI |
+- Advanced Java and Spring Ecosystem
+- Python and Django Applications
+- Microservices and Distributed Systems
+- Database Optimization
+- React and Frontend Architecture
+- Docker and Cloud Technologies
+- Generative AI Integration
+- UI/UX and Product Engineering
 
 ---
 
-## 13 · UI/UX & Product Design
+# 13 · Technical Training & Knowledge Sharing
 
-![UI UX Design](https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=1200&auto=format&fit=crop&q=85)
+Knowledge-sharing areas:
 
-Design interests:
-
-- User-centered design
-- Wireframes and prototypes
-- Design systems and components
-- Responsive layouts
-- Dashboard interfaces
-- Data visualization
-- Product usability
-
----
-
-## 14 · Technical Training & Knowledge Sharing
-
-I also focus on explaining software engineering concepts through structured technical learning and practical implementation.
-
-Topics:
-
-- Programming and OOP
-- Java and Spring Ecosystem
+- Programming Fundamentals
+- Object-Oriented Programming
+- Java and Spring Framework
 - Python and Django
 - Database Management
-- Web Development
+- Web Application Development
 - Software Architecture
 - Data Analytics
-- Practical Project Development
 
 ---
 
-## 15 · Professional Achievements
+# 14 · Achievements & Recognition
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4" width="100%" />
 </p>
 
-Additional portfolio milestones to showcase as they are achieved:
+### Professional Milestones
 
-- Major project releases
+- Application development projects
+- Technical knowledge sharing
+- Software engineering practice
 - Open-source contributions
+- Continuous learning milestones
 - Technical certifications
-- Engineering milestones
-- Community collaborations
-- Learning and development milestones
 
 ---
 
-## 16 · Connect & Collaborate
+# 15 · Connect & Collaborate
 
 <p align="center">
   <a href="https://github.com/shubhamshrivastav07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -418,7 +409,7 @@ Additional portfolio milestones to showcase as they are achieved:
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=20C9B0&center=true&vCenter=true&width=750&lines=Build+Meaningful+Software;Design+Scalable+Systems;Learn+Every+Day;Share+Knowledge;Keep+Growing." />
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:081526,45:123B5D,100:12B8A6)
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:081526,45:123B5D,100:20C9B0)
 
 <p align="center">
   <b>ENGINEER WITH PURPOSE · BUILD WITH QUALITY · GROW WITH CONSISTENCY</b>

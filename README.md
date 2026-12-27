@@ -1,39 +1,38 @@
-````markdown
 # SHUBHAM SHRIVASTAV
 ### Software Engineer | Full Stack Developer | Technology Trainer
 
-![Hero](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081526,30:123B5D,65:087E8B,100:20C9B0&text=BUILDING%20DIGITAL%20SOLUTIONS&fontSize=31&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20System%20Architecture%20%7C%20Innovation&descSize=14&descAlignY=60)
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=700&color=20C9B0&center=true&vCenter=true&width=850&lines=Enterprise+Application+Development;Java+%7C+Spring+Boot+%7C+Microservices;Python+%7C+Django+%7C+REST+APIs;Full+Stack+Engineering;Database+Design+%7C+System+Architecture;Design.+Develop.+Deliver.+Grow." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081526,30:123B5D,65:087E8B,100:20C9B0&text=BUILDING%20DIGITAL%20SOLUTIONS&fontSize=31&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20System%20Architecture%20%7C%20Innovation&descSize=14&descAlignY=60" width="100%" alt="Building Digital Solutions banner"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhamshrivastav07&style=for-the-badge&color=087E8B&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/shubhamshrivastav07?style=for-the-badge&color=164E83&label=FOLLOWERS" />
-  <img src="https://img.shields.io/github/stars/shubhamshrivastav07?style=for-the-badge&color=E3A008&label=STARS" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=700&color=20C9B0&center=true&vCenter=true&width=850&lines=Enterprise+Application+Development;Java+%7C+Spring+Boot+%7C+Microservices;Python+%7C+Django+%7C+REST+APIs;Full+Stack+Engineering;Database+Design+%7C+System+Architecture;Design.+Develop.+Deliver.+Grow." alt="Animated developer introduction"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shubhamshrivastav07&style=for-the-badge&color=087E8B&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/shubhamshrivastav07?style=for-the-badge&color=164E83&label=FOLLOWERS" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/shubhamshrivastav07?style=for-the-badge&color=E3A008&label=STARS" alt="GitHub stars"/>
 </p>
 
 ---
 
 # 01 · Annual GitHub Contribution Calendar
 
+<p align="center"><b>CONSISTENCY · COMMITMENT · CONTINUOUS DEVELOPMENT</b></p>
+
 <p align="center">
-  <b>CONSISTENCY · COMMITMENT · CONTINUOUS DEVELOPMENT</b>
+  <img src="https://ghchart.rshah.org/20C9B0/shubhamshrivastav07" width="100%" alt="Annual GitHub contribution calendar"/>
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/20C9B0/shubhamshrivastav07" width="100%" alt="Annual GitHub contribution calendar" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated annual contribution snake" />
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shubhamshrivastav07&theme=github-dark-blue&hide_border=true&ring=20C9B0&fire=E3A008&currStreakLabel=20C9B0" width="90%" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=shubhamshrivastav07&theme=github-dark-blue&hide_border=true&ring=20C9B0&fire=E3A008&currStreakLabel=20C9B0" width="90%" alt="GitHub contribution streak"/>
 </p>
 
 ---
@@ -41,20 +40,20 @@
 # 02 · Developer Activity Dashboard
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhamshrivastav07&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshrivastav07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhamshrivastav07&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshrivastav07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages"/>
 </p>
 
 ### Development Activity Timeline
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshrivastav07&bg_color=0D1117&color=20C9B0&line=087E8B&point=FFFFFF&area=true&hide_border=true&custom_title=Developer%20Activity%20Timeline" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshrivastav07&bg_color=0D1117&color=20C9B0&line=087E8B&point=FFFFFF&area=true&hide_border=true&custom_title=Developer%20Activity%20Timeline" width="100%" alt="Developer activity timeline"/>
 </p>
 
 ### GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" alt="GitHub trophies"/>
 </p>
 
 ---
@@ -76,14 +75,18 @@
 
 ### Annual Commit Trend
 
+> Optional: this image needs a separate workflow that generates `yearly-commits.svg`. Until that workflow exists, this section can be removed or left as a future enhancement.
+
+<!-- Uncomment after creating the yearly-commits.svg workflow output.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/yearly-commits.svg" width="100%" alt="Yearly commit growth chart" />
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/output/yearly-commits.svg" width="100%" alt="Yearly commit growth chart"/>
 </p>
+-->
 
 ### Detailed Engineering Analytics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" width="100%" alt="GitHub engineering metrics" />
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" width="100%" alt="GitHub engineering metrics"/>
 </p>
 
 ---
@@ -144,10 +147,10 @@ My technical interests include scalable application design, database-driven syst
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### Animated Technology Collection
+### Technology Collection
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django,js,react,html,css,mysql,postgres,mongodb,redis,docker,aws,git,github,figma&perline=9" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,js,react,html,css,mysql,postgres,mongodb,redis,docker,aws,git,github,figma&perline=9" alt="Technology icons"/>
 </p>
 
 ---
@@ -155,15 +158,14 @@ My technical interests include scalable application design, database-driven syst
 # 06 · Engineering Activity & Focus Areas
 
 <p align="center">
-  <img src="https://img.shields.io/badge/01-Backend%20Engineering-087E8B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/02-Frontend%20Development-164E83?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/03-Database%20Design-7353BA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/01-Backend%20Engineering-087E8B?style=for-the-badge" alt="Backend engineering"/>
+  <img src="https://img.shields.io/badge/02-Frontend%20Development-164E83?style=for-the-badge" alt="Frontend development"/>
+  <img src="https://img.shields.io/badge/03-Database%20Design-7353BA?style=for-the-badge" alt="Database design"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/04-System%20Architecture-087E8B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/05-UI%2FUX%20Design-DB6B32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/06-Data%20Analytics-247BA0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/04-System%20Architecture-087E8B?style=for-the-badge" alt="System architecture"/>
+  <img src="https://img.shields.io/badge/05-UI%2FUX%20Design-DB6B32?style=for-the-badge" alt="UI UX design"/>
+  <img src="https://img.shields.io/badge/06-Data%20Analytics-247BA0?style=for-the-badge" alt="Data analytics"/>
 </p>
 
 ### Engineering Competency Matrix
@@ -242,8 +244,8 @@ flowchart TD
     C --> D[Repository Layer]
     D --> E[(Database)]
     C --> F[External API]
-    C --> G[Security & Authentication]
-````
+    C --> G[Security and Authentication]
+```
 
 ### Microservices Ecosystem
 
@@ -274,19 +276,21 @@ flowchart LR
 
 # 09 · UI/UX & Digital Product Design
 
-\<p align="center">   \<img src="[https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=1200&auto=format&fit=crop&q=85](https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=1200\&auto=format\&fit=crop\&q=85)" width="100%" alt="UI UX design workspace" /> \</p>
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=1200&auto=format&fit=crop&q=85" width="100%" alt="UI UX design workspace"/>
+</p>
 
 ### Product Design Activities
 
-| Activity          | Focus                            |
-| ----------------- | -------------------------------- |
-| Research          | User needs and requirements      |
-| Wireframing       | Layout and information hierarchy |
-| Prototyping       | Interactive user flows           |
-| Design Systems    | Reusable visual components       |
-| Dashboard Design  | Data visualization               |
-| Responsive Design | Multi-device interfaces          |
-| Usability         | Navigation and accessibility     |
+| Activity | Focus |
+|---|---|
+| Research | User needs and requirements |
+| Wireframing | Layout and information hierarchy |
+| Prototyping | Interactive user flows |
+| Design Systems | Reusable visual components |
+| Dashboard Design | Data visualization |
+| Responsive Design | Multi-device interfaces |
+| Usability | Navigation and accessibility |
 
 ### Design-to-Development Workflow
 
@@ -314,23 +318,23 @@ The following activities are useful for understanding long-term engineering cons
 - Repository maintenance
 - Technology distribution
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg](https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg)" width="100%" alt="Developer habits analytics" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhamshrivastav07/shubhamshrivastav07/metrics/github-metrics.svg" width="100%" alt="Developer habits analytics"/>
+</p>
 
 ---
 
 # 11 · Weekly Development Schedule
 
-| Day       | Focus           | Planned Activity           |
-| --------- | --------------- | -------------------------- |
-| Monday    | Java & Spring   | Backend engineering        |
-| Tuesday   | Python & Django | Web applications           |
-| Wednesday | Database        | SQL and data modeling      |
-| Thursday  | Frontend        | React and JavaScript       |
-| Friday    | Architecture    | APIs and system design     |
-| Saturday  | Projects        | Build and improve          |
-| Sunday    | Review          | Learning and documentation |
+| Day | Focus | Planned Activity |
+|---|---|---|
+| Monday | Java & Spring | Backend engineering |
+| Tuesday | Python & Django | Web applications |
+| Wednesday | Database | SQL and data modeling |
+| Thursday | Frontend | React and JavaScript |
+| Friday | Architecture | APIs and system design |
+| Saturday | Projects | Build and improve |
+| Sunday | Review | Learning and documentation |
 
 ### Weekly Development Checklist
 
@@ -352,7 +356,7 @@ flowchart TD
     B --> C[Full Stack Development]
     C --> D[Enterprise Application Development]
     D --> E[Microservices Architecture]
-    E --> F[Cloud & DevOps]
+    E --> F[Cloud and DevOps]
     F --> G[Advanced System Design]
     G --> H[AI Integrated Applications]
 ```
@@ -387,9 +391,9 @@ Knowledge-sharing areas:
 
 # 14 · Achievements & Recognition
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4](https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07\&theme=algolia\&no-frame=true\&no-bg=true\&column=4)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shubhamshrivastav07&theme=algolia&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub achievements"/>
+</p>
 
 ### Professional Milestones
 
@@ -404,22 +408,23 @@ Knowledge-sharing areas:
 
 # 15 · Connect & Collaborate
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/shubhamshrivastav07](https://github.com/shubhamshrivastav07)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/shubhamshrivastav07">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=20C9B0&center=true&vCenter=true&width=750&lines=Build+Meaningful+Software;Design+Scalable+Systems;Learn+Every+Day;Share+Knowledge;Keep+Growing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2500\&pause=800\&color=20C9B0\&center=true\&vCenter=true\&width=750\&lines=Build+Meaningful+Software;Design+Scalable+Systems;Learn+Every+Day;Share+Knowledge;Keep+Growing)." />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=20C9B0&center=true&vCenter=true&width=750&lines=Build+Meaningful+Software;Design+Scalable+Systems;Learn+Every+Day;Share+Knowledge;Keep+Growing" alt="Developer motto"/>
+</p>
 
+<p align="center">
+  <b>ENGINEER WITH PURPOSE · BUILD WITH QUALITY · GROW WITH CONSISTENCY</b>
+</p>
 
-
-\<p align="center">
-&#x20; \<b>ENGINEER WITH PURPOSE · BUILD WITH QUALITY · GROW WITH CONSISTENCY\</b>
-\</p>
-\`\`\`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:081526,45:123B5D,100:20C9B0" width="100%" alt="Footer banner"/>
+</p>
